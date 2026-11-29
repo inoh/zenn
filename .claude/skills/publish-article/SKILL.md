@@ -96,6 +96,7 @@ published: true
 - 図は SVG で作り、PNG に変換して使う
   - SVG ソース: `diagrams/{スラッグ}/{name}.svg`（`/images` の外に置く）
   - PNG: `images/{スラッグ}/{name}.png`
+  - 出力先を先に作る: `mkdir -p images/{スラッグ} diagrams/{スラッグ}`
   - 変換: `rsvg-convert -z 2 diagrams/{スラッグ}/{name}.svg -o images/{スラッグ}/{name}.png`
 - 記事からは絶対パスで参照する: `![代替テキスト](/images/{スラッグ}/{name}.png)`（相対パス不可）
 - SVG の作り方
