@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <defs>
+    <style>
+      .h { font-size: 22px; font-weight: 800; fill: #111827; }
+      .l { font-size: 16px; fill: #374151; }
+      .note { font-size: 14px; fill: #6B7280; }
+    </style>
+  </defs>
+  <rect width="1200" height="560" fill="#FFFFFF"/>
+
+  <text x="40" y="52" font-size="28" font-weight="800" fill="#111827">人間が時間を使う場所はこう変わる</text>
+  <text x="40" y="80" class="note">※ 筆者の体感によるイメージ図です（計測データではありません）</text>
+
+  <!-- 左：これまで -->
+  <rect x="30" y="105" width="555" height="420" rx="16" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="145" class="h">これまで</text>
+  <text x="170" y="145" class="note">実装とテストに一番時間がかかる</text>
+
+  <text x="60" y="196" class="l">ユーザー要求</text>
+  <rect x="200" y="180" width="70" height="24" rx="6" fill="#FDBA74"/>
+  <text x="60" y="246" class="l">要件定義</text>
+  <rect x="200" y="230" width="110" height="24" rx="6" fill="#FDBA74"/>
+  <text x="60" y="296" class="l">設計</text>
+  <rect x="200" y="280" width="190" height="24" rx="6" fill="#FDBA74"/>
+  <text x="60" y="346" class="l">実装</text>
+  <rect x="200" y="330" width="340" height="24" rx="6" fill="#F97316"/>
+  <text x="60" y="396" class="l">単体・結合テスト</text>
+  <rect x="200" y="380" width="250" height="24" rx="6" fill="#FDBA74"/>
+  <text x="60" y="446" class="l">受け入れテスト</text>
+  <rect x="200" y="430" width="110" height="24" rx="6" fill="#FDBA74"/>
+  <text x="60" y="496" class="note">→ 要求・要件は「早く終わらせて実装へ」になりがち</text>
+
+  <!-- 矢印 -->
+  <path d="M592 315 L608 315" stroke="#9CA3AF" stroke-width="4"/>
+  <path d="M606 303 L620 315 L606 327 Z" fill="#9CA3AF"/>
+
+  <!-- 右：AI時代 -->
+  <rect x="615" y="105" width="555" height="420" rx="16" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <text x="645" y="145" class="h">AI時代</text>
+  <text x="735" y="145" class="note">上流（決める・確かめる）に集中する</text>
+
+  <text x="645" y="196" class="l">ユーザー要求</text>
+  <rect x="815" y="180" width="320" height="24" rx="6" fill="#F97316"/>
+  <text x="645" y="246" class="l">要件定義</text>
+  <rect x="815" y="230" width="290" height="24" rx="6" fill="#F97316"/>
+  <text x="645" y="296" class="l">ドメインモデル確認</text>
+  <rect x="815" y="280" width="200" height="24" rx="6" fill="#A78BFA"/>
+  <text x="645" y="346" class="l">設計・実装</text>
+  <rect x="815" y="330" width="40" height="24" rx="6" fill="#93C5FD"/>
+  <text x="865" y="348" class="note">AIが作る（人間はOK/NGだけ）</text>
+  <text x="645" y="396" class="l">単体・結合テスト</text>
+  <rect x="815" y="380" width="40" height="24" rx="6" fill="#93C5FD"/>
+  <text x="865" y="398" class="note">AIが書いて実行</text>
+  <text x="645" y="446" class="l">受け入れテスト</text>
+  <rect x="815" y="430" width="230" height="24" rx="6" fill="#F97316"/>
+  <text x="645" y="496" class="note">→ 空いた時間を、顧客との会話と確認に回す</text>
+</svg>
